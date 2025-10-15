@@ -1,0 +1,7 @@
+question_id,question,expected_sources,retrieval_hit,generation_score,should_abstain
+1,What are the main benefits of solar energy?,doc_solar_energy,True,1.6666666666666667,False
+2,How does photosynthesis work?,doc_photosynthesis,True,1.6666666666666667,False
+3,What is the capital of France?,,False,1.6666666666666667,True
+4,How do electric cars impact the environment?,doc_electric_vehicles,True,1.6666666666666667,False
+5,What are common renewable energy sources?,"doc_solar_energy, doc_wind_energy, doc_hydroelectric_power, doc_geothermal_energy",False,0.6666666666666666,False
+6,How efficient are modern solar panels?,doc_solar_energy,True,1.6666666666666667,False
